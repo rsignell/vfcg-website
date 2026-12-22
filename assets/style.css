@@ -81,3 +81,12 @@ footer p { margin: 0; }
 /* Markdown event entries: each "###" heading inside the events section */
 main h3 { margin: 1.6rem 0 0.2rem; font-size: 1.2rem; color: var(--text); }
 main h3 + p strong { color: var(--soil); font-family: system-ui, sans-serif; font-size: 0.85rem; letter-spacing: 0.05em; text-transform: uppercase; }
+
+/* Header logo */
+.hero { padding: 2.25rem 0; }
+.hero-inner { display: flex; align-items: center; gap: 1.5rem; }
+.logo { width: 170px; height: auto; flex-shrink: 0; filter: drop-shadow(0 2px 6px rgba(0,0,0,0.25)); }
+@media (max-width: 560px) {
+  .hero-inner { flex-direction: column; text-align: center; gap: 1rem; }
+  .logo { width: 220px; }
+}

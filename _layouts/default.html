@@ -6,13 +6,17 @@
   <title>{{ site.title }}</title>
   <meta name="description" content="{{ site.description }}">
   <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+  <link rel="icon" type="image/png" href="{{ '/assets/logo.png' | relative_url }}">
 </head>
 <body>
   <header class="hero">
-    <div class="wrap">
+    <div class="wrap hero-inner">
+      <img class="logo" src="{{ '/assets/logo.png' | relative_url }}" alt="Valley Farm Community Garden logo">
+      <div>
       <p class="eyebrow">Pocasset · Bourne, Massachusetts</p>
       <h1>{{ site.title }}</h1>
       <p class="tagline">{{ site.tagline }}</p>
+      </div>
     </div>
   </header>
 
