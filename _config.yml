@@ -1,0 +1,6 @@
+title: Valley Farm Community Garden
+description: A non-profit organic community garden in Pocasset (Bourne), Massachusetts.
+tagline: Growing fresh, organic food for our families and our neighbors.
+markdown: kramdown
+exclude:
+  - README.md
