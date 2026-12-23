@@ -70,13 +70,12 @@ VFCG is run by a volunteer board elected by the members. Interested in serving? 
 
 - Chair: Diane Speers
 - Treasurer: Libby Signell
-- Secretary: *open, volunteers welcome*
+- Secretary: Jean Hills
 
 **Directors**
 
 - Bill Goranson
 - Bill Henry
-- Jean Hills
 - Carolee Packard
 - Joe Pacheco
 - George Slade
