@@ -62,6 +62,25 @@ Fall clean-up of plots and common areas. Come for an hour or two; every bit help
 
 Year in review, board elections and planning for next season. In person and online.
 
+## Board of Directors
+
+VFCG is run by a volunteer board elected by the members. Interested in serving? Talk to any board member at a garden event.
+
+**Officers**
+
+- Chair: Diane Speers
+- Treasurer: Mike Ryan
+- Secretary: Libby Signell
+
+**Directors**
+
+- Bill Goranson
+- Bill Henry
+- Jean Hills
+- Carolee Packard
+- Joe Pacheco
+- George Slade
+
 ## Find Us
 
 **Garden:** 892 County Road, Pocasset, MA<br>
