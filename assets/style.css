@@ -90,3 +90,9 @@ main h3 + p strong { color: var(--soil); font-family: system-ui, sans-serif; fon
   .hero-inner { flex-direction: column; text-align: center; gap: 1rem; }
   .logo { width: 220px; }
 }
+
+/* Site navigation */
+.sitenav { background: var(--green-light); border-bottom: 1px solid #d5e2cf; }
+.sitenav .wrap { display: flex; gap: 1.5rem; padding-top: 0.6rem; padding-bottom: 0.6rem; }
+.sitenav a { color: var(--green); font-family: system-ui, sans-serif; font-size: 0.95rem; font-weight: 600; text-decoration: none; }
+.sitenav a:hover { text-decoration: underline; }
