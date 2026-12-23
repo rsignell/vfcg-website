@@ -69,8 +69,8 @@ VFCG is run by a volunteer board elected by the members. Interested in serving? 
 **Officers**
 
 - Chair: Diane Speers
-- Treasurer: Mike Ryan
-- Secretary: Libby Signell
+- Treasurer: Libby Signell
+- Secretary: *open, volunteers welcome*
 
 **Directors**
 
