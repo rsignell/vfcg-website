@@ -64,7 +64,7 @@ Year in review, board elections and planning for next season. In person and onli
 
 ## Board of Directors
 
-VFCG is run by a volunteer board elected by the members. Interested in serving? Talk to any board member at a garden event. See what the board has been working on in the [meeting minutes](minutes/).
+VFCG is run by a volunteer board elected by the members. Interested in serving? Talk to any board member at a garden event.
 
 **Officers**
 

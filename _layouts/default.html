@@ -20,12 +20,18 @@
     </div>
   </header>
 
+  {% comment %}
+    Nav bar hidden while the board decides whether to post minutes.
+    Remove the comment tags around it to bring it back.
+  {% endcomment %}
+  {% comment %}
   <nav class="sitenav">
     <div class="wrap">
       <a href="{{ '/' | relative_url }}">Home</a>
       <a href="{{ '/minutes/' | relative_url }}">Meeting Minutes</a>
     </div>
   </nav>
+  {% endcomment %}
 
   <main class="wrap">
 {{ content }}
